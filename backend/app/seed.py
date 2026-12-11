@@ -1187,7 +1187,7 @@ def main() -> None:
         if settings.app_env == "production":
             raise RuntimeError("Refusing to reset database when APP_ENV=production")
         Base.metadata.drop_all(bind=engine)
-        Base.metadata.create_all(bind=engine)
+    Base.metadata.create_all(bind=engine)
 
     with SessionLocal() as db:
         counts = seed_database(db)
