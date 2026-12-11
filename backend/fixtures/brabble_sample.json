@@ -1,0 +1,33 @@
+{
+  "refreshedAt": "2026-12-11T09:00:00.000Z",
+  "origin": "store",
+  "total": 1,
+  "count": 1,
+  "offset": 0,
+  "limit": 50,
+  "attribution": "Powered by Brabble.ai",
+  "docs": "https://brabble.ai/developers",
+  "listings": [
+    {
+      "id": "brb-sample-101",
+      "title": "Deccan Campus Build Challenge",
+      "organiser": "Deccan Engineering Forum",
+      "type": "HACKATHON",
+      "kind": "competition",
+      "platform": "Unstop",
+      "url": "https://unstop.com/example-deccan-build",
+      "shareUrl": "https://brabble.ai/l/brb-sample-101",
+      "deadline": "2027-01-25T18:29:00.000Z",
+      "mode": "HYBRID",
+      "city": "bengaluru",
+      "prize": {
+        "label": "₹1,00,000",
+        "inr": 100000
+      },
+      "team": "1-4",
+      "fee": "Free",
+      "eligibility": ["B.Tech / B.E. students across India"],
+      "registered": 420
+    }
+  ]
+}

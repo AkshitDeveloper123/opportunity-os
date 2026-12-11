@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "id": "hc-sample-001",
+      "slug": "european-open-systems-hack",
+      "url": "https://hackalendar.com/e/european-open-systems-hack",
+      "name": "European Open Systems Hack",
+      "description": "48-hour collaborative build event exploring open developer infrastructure.",
+      "startAt": "2027-03-14",
+      "endAt": "2027-03-16",
+      "timezone": null,
+      "temporalPrecision": {
+        "start": "date",
+        "end": "date",
+        "timezone": null
+      },
+      "mode": "online",
+      "venue": null,
+      "city": null,
+      "cityLabel": null,
+      "countryCode": null,
+      "themes": ["ai", "data"],
+      "prizePool": "€2,000",
+      "isFree": true,
+      "registrationUrl": "https://lu.ma/example-open-systems",
+      "registrationDeadline": "2027-03-10T18:00:00.000Z",
+      "organizer": "Open Builders Europe",
+      "status": "published",
+      "picked": true,
+      "pickedAt": "2026-12-10T10:00:00.000Z",
+      "lastVerifiedAt": "2026-12-11T00:15:00.000Z"
+    }
+  ],
+  "meta": {
+    "total": 1,
+    "generatedAt": "2026-12-11T09:30:00.000Z",
+    "offset": 0,
+    "hasMore": false,
+    "nextOffset": null
+  }
+}
